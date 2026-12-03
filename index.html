@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 Game Maker</h1>
+    <p>Design your own catch-the-items game, then play it instantly.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="settings">
+      <h2>1. Customize</h2>
+
+      <label>Game title
+        <input type="text" id="title" maxlength="24" value="Star Catcher">
+      </label>
+
+      <label>Player
+        <select id="player">
+          <option>🧺</option><option>🚀</option><option>🐱</option><option>🛸</option><option>🦊</option>
+        </select>
+      </label>
+
+      <label>Good item (catch it)
+        <select id="good">
+          <option>⭐</option><option>🍎</option><option>💎</option><option>🍪</option><option>🪙</option>
+        </select>
+      </label>
+
+      <label>Bad item (avoid it)
+        <select id="bad">
+          <option>💣</option><option>☄️</option><option>🕷️</option><option>🌵</option><option>👻</option>
+        </select>
+      </label>
+
+      <label>Fall speed: <span id="speedVal">3</span>
+        <input type="range" id="speed" min="1" max="8" value="3">
+      </label>
+
+      <label>Time (seconds): <span id="timeVal">30</span>
+        <input type="range" id="time" min="10" max="90" step="5" value="30">
+      </label>
+
+      <label>Lives: <span id="livesVal">3</span>
+        <input type="range" id="lives" min="1" max="5" value="3">
+      </label>
+
+      <label>Background
+        <select id="theme">
+          <option value="night">Night sky</option>
+          <option value="ocean">Ocean</option>
+          <option value="sunset">Sunset</option>
+          <option value="forest">Forest</option>
+        </select>
+      </label>
+
+      <button id="playBtn" class="primary">▶ Play my game</button>
+    </section>
+
+    <section class="panel" id="stage">
+      <h2 id="gameTitle">Star Catcher</h2>
+      <div class="hud">
+        <span>Score: <b id="score">0</b></span>
+        <span>Time: <b id="timer">30</b></span>
+        <span>Lives: <b id="livesHud">3</b></span>
+        <span>Best: <b id="best">0</b></span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="canvas" width="480" height="560"></canvas>
+        <div id="overlay">
+          <p id="overlayText">Press “Play my game” to start!</p>
+        </div>
+      </div>
+      <p class="hint">Move with ← → keys, mouse, or touch.</p>
+    </section>
+  </main>
+
+  <footer>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</footer>
+  <script src="script.js"></script>
+</body>
+</html>
